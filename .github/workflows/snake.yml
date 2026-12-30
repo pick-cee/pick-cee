@@ -20,9 +20,11 @@ jobs:
       - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
+          # The dots are the contribution calendar's colours on akinloluwa.dev, by day and by night, and the
+          # snake is the site's line colour by day and its lime by night.
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#26352c&color_dots=#e9eae6,#b3ccac,#7dac83,#3f7d5b,#173f2e
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#d3e68a&color_dots=#262b24,#3a5a41,#5d8c5f,#9ec27c,#d3e68a
 
       - uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
         with:
